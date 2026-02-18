@@ -5,7 +5,7 @@ from rich.table import Table
 from typing import List, Dict, Any
 from datetime import datetime
 
-def human_readable_size(size: int) -> str:
+def human_readable_size(size: int | float | None) -> str:
     """Converts bytes to a human-readable format."""
     if size is None:
         return "N/A"

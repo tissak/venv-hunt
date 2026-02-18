@@ -2,7 +2,7 @@
 name = "venv-hunt"
 version = "0.1.0"
 description = "A tool to find and analyze disk usage of Python virtual environments."
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Tony Issakov", email = "tonyissakov@gmail.com" }]
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
